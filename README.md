@@ -1,4 +1,5 @@
 <p align="center">
+  <img src="assets/brand/icon.svg" width="120" alt="thesis-engine mark">
   <img alt="Thesis Engine — a research feeder that seeds vibe-thesis projects with topics and starter sources" src="https://626labs.dev/assets/brand/plugins/thesis-engine-banner-1500x500.png" />
 </p>
 
