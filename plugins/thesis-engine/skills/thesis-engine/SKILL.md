@@ -12,7 +12,7 @@ description: >
   trigger on "run the engine", "find me a topic", "what should I write about next",
   or "give me sources for X". This skill produces inputs for the vibe-thesis Thesis
   Template — it does not replace the drafting work that happens inside vibe-thesis.
-version: 0.2.3
+version: 0.2.4
 ---
 
 # Thesis Engine — Research Feeder for vibe-thesis
