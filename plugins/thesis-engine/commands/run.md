@@ -1,7 +1,7 @@
 ---
 description: Run the Thesis Engine pipeline — discover a topic, gather sources for vibe-thesis
 allowed-tools: Read, Write, Edit, Bash, WebSearch
-argument-hint: [--domain NAME] [--auto] [--count N] [--blog]
+argument-hint: "[--domain NAME] [--auto] [--count N] [--blog]"
 ---
 
 Invoke the `thesis-engine` skill and execute Stages 1 + 2 from `${CLAUDE_PLUGIN_ROOT}/skills/thesis-engine/SKILL.md`.
