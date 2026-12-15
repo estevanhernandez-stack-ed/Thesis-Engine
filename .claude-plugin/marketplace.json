@@ -10,7 +10,7 @@
       "source": "./plugins/thesis-engine",
       "description": "Research feeder for vibe-thesis projects. Discovers cutting-edge thesis topics, gathers primary sources / opposing positions / methodological precedents across five research axes, and emits research notes + a Pandoc-ready BibTeX bibliography in vibe-thesis-shaped subdirectories ready to drop into ThesisStudio. Optional Smart Brevity blog adapter for BlogStudio.",
       "author": {
-        "name": "Estevan Hernandez"
+        "name": "626Labs LLC"
       },
       "homepage": "https://github.com/estevanhernandez-stack-ed/Thesis-Engine",
       "keywords": [
